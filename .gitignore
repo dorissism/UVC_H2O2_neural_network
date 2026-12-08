@@ -1,1 +1,17 @@
-/tcc_tuner
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Jupyter & Colab
+.ipynb_checkpoints/
+
+# Keras Tuner
+/tcc_tuner/
+UVC_H2O2_tuning/
+
+# Arquivos temporários do OS
+.DS_Store
+Thumbs.db
